@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:08:29.883Z",
+  "updatedAt": "2026-11-28T17:39:41.843Z",
   "openvsx": {
     "version": "1.5.6",
     "downloadCount": 955802
@@ -11,15 +11,15 @@
     },
     "cognispec": {
       "version": "0.1.0",
-      "downloadCount": 1859740
+      "downloadCount": 1859741
     }
   },
   "github": {
     "dailyTotal": 90,
-    "checksToday": 72,
+    "checksToday": 75,
     "failedToday": 0,
-    "runsToday": 37,
-    "lastRunAt": "2026-11-28T17:07:01Z",
+    "runsToday": 38,
+    "lastRunAt": "2026-11-28T17:37:01Z",
     "countsComplete": true,
     "day": "2026-11-28"
   },
