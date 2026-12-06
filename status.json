@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:38:29.487Z",
+  "updatedAt": "2026-12-06T00:09:26.634Z",
   "openvsx": {
     "version": "1.5.6",
     "downloadCount": 956893
@@ -16,12 +16,12 @@
   },
   "github": {
     "dailyTotal": 90,
-    "checksToday": 44,
+    "checksToday": 3,
     "failedToday": 0,
-    "runsToday": 9,
-    "lastRunAt": "2026-12-05T23:37:01Z",
+    "runsToday": 1,
+    "lastRunAt": "2026-12-06T00:07:01Z",
     "countsComplete": true,
-    "day": "2026-12-05"
+    "day": "2026-12-06"
   },
   "imac": {
     "dailyTotal": 2000,
