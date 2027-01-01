@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T22:10:38.867Z",
+  "updatedAt": "2027-01-01T02:46:01.013Z",
   "openvsx": {
     "version": "1.5.6",
-    "downloadCount": 959399
+    "downloadCount": 959415
   },
   "extensions": {
     "promptr": {
       "version": "1.5.6",
-      "downloadCount": 959399
+      "downloadCount": 959415
     },
     "cognispec": {
       "version": "0.1.0",
@@ -16,12 +16,12 @@
   },
   "github": {
     "dailyTotal": 90,
-    "checksToday": 32,
+    "checksToday": 8,
     "failedToday": 0,
-    "runsToday": 4,
-    "lastRunAt": "2026-12-31T22:06:48Z",
+    "runsToday": 1,
+    "lastRunAt": "2027-01-01T02:41:16Z",
     "countsComplete": true,
-    "day": "2026-12-31"
+    "day": "2027-01-01"
   },
   "imac": {
     "dailyTotal": 2000,
